@@ -170,6 +170,7 @@ Here,I upload daily leetcode problems solved by me with simple solutions.
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/shivamshukla02/leetcode-solutions/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
+| [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 ## Enumeration
 |  |
 | ------- |
@@ -665,6 +666,7 @@ Here,I upload daily leetcode problems solved by me with simple solutions.
 | [3340-check-balanced-string](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3340-check-balanced-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3794-reverse-string-prefix](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3794-reverse-string-prefix) |
+| [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3856-trim-trailing-vowels](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3894-traffic-signal-color) |
@@ -697,6 +699,7 @@ Here,I upload daily leetcode problems solved by me with simple solutions.
 | [3074-apple-redistribution-into-boxes](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3074-apple-redistribution-into-boxes) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3745-maximize-expression-of-three-elements) |
+| [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/shivamshukla02/leetcode-solutions/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Minimax
