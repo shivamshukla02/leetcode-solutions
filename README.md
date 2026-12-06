@@ -291,6 +291,7 @@ Here,I upload daily leetcode problems solved by me with simple solutions.
 | [3718-smallest-missing-multiple-of-k](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
+| [3941-password-strength](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3941-password-strength) |
 | [3945-digit-frequency-score](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 ## Two Pointers
 |  |
@@ -672,6 +673,7 @@ Here,I upload daily leetcode problems solved by me with simple solutions.
 | [3856-trim-trailing-vowels](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3894-traffic-signal-color) |
+| [3941-password-strength](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3941-password-strength) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Greedy
 |  |
