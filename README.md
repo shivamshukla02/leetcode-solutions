@@ -518,6 +518,7 @@ Here,I upload daily leetcode problems solved by me with simple solutions.
 | [4010-maximize-pair-strength-using-gcd](https://github.com/shivamshukla02/leetcode-solutions/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/shivamshukla02/leetcode-solutions/tree/master/4014-minimum-total-price-after-applying-discounts) |
 | [4020-elevator-requests-i](https://github.com/shivamshukla02/leetcode-solutions/tree/master/4020-elevator-requests-i) |
+| [4062-transform-array-using-pair-operations](https://github.com/shivamshukla02/leetcode-solutions/tree/master/4062-transform-array-using-pair-operations) |
 ## Sorting
 |  |
 | ------- |
@@ -627,6 +628,7 @@ Here,I upload daily leetcode problems solved by me with simple solutions.
 | [0292-nim-game](https://github.com/shivamshukla02/leetcode-solutions/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/shivamshukla02/leetcode-solutions/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/shivamshukla02/leetcode-solutions/tree/master/2396-strictly-palindromic-number) |
+| [4062-transform-array-using-pair-operations](https://github.com/shivamshukla02/leetcode-solutions/tree/master/4062-transform-array-using-pair-operations) |
 ## String
 |  |
 | ------- |
