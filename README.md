@@ -495,6 +495,7 @@ Here,I upload daily leetcode problems solved by me with simple solutions.
 | [3452-sum-of-good-numbers](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3452-sum-of-good-numbers) |
 | [3467-transform-array-by-parity](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3467-transform-array-by-parity) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3523-make-array-non-decreasing](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3523-make-array-non-decreasing) |
 | [3668-restore-finishing-order](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3668-restore-finishing-order) |
 | [3683-earliest-time-to-finish-one-task](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3683-earliest-time-to-finish-one-task) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
@@ -712,6 +713,7 @@ Here,I upload daily leetcode problems solved by me with simple solutions.
 | [2864-maximum-odd-binary-number](https://github.com/shivamshukla02/leetcode-solutions/tree/master/2864-maximum-odd-binary-number) |
 | [2938-separate-black-and-white-balls](https://github.com/shivamshukla02/leetcode-solutions/tree/master/2938-separate-black-and-white-balls) |
 | [3074-apple-redistribution-into-boxes](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3074-apple-redistribution-into-boxes) |
+| [3523-make-array-non-decreasing](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3523-make-array-non-decreasing) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3745-maximize-expression-of-three-elements](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3745-maximize-expression-of-three-elements) |
@@ -744,6 +746,7 @@ Here,I upload daily leetcode problems solved by me with simple solutions.
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shivamshukla02/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shivamshukla02/leetcode-solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2000-reverse-prefix-of-word](https://github.com/shivamshukla02/leetcode-solutions/tree/master/2000-reverse-prefix-of-word) |
+| [3523-make-array-non-decreasing](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3523-make-array-non-decreasing) |
 ## Graph Theory
 |  |
 | ------- |
@@ -784,6 +787,7 @@ Here,I upload daily leetcode problems solved by me with simple solutions.
 | ------- |
 | [0496-next-greater-element-i](https://github.com/shivamshukla02/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shivamshukla02/leetcode-solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [3523-make-array-non-decreasing](https://github.com/shivamshukla02/leetcode-solutions/tree/master/3523-make-array-non-decreasing) |
 ## Quicksort
 |  |
 | ------- |
